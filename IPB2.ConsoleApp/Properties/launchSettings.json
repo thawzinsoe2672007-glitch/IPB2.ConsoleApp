@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "IPB2.ConsoleApp": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
